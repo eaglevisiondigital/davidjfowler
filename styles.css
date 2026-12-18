@@ -914,3 +914,65 @@ html{
     justify-self:start;
   }
 }
+
+.ministry-partnership{
+  max-width:1450px;
+  margin:0 auto 110px;
+}
+
+.ministry-partnership-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+
+.ministry-partnership-grid .feature-card{
+  min-height:0;
+}
+
+.ministry-partnership-logo{
+  align-self:center;
+  width:min(100%,320px);
+  height:160px;
+  object-fit:contain;
+}
+
+.ministry-partnership-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:auto;
+  padding-top:10px;
+}
+
+.ministry-partnership-actions a.button{
+  margin-top:0;
+  color:inherit;
+  font-weight:850;
+}
+
+.ministry-partnership-actions a.button-primary{
+  color:white;
+}
+
+.ministry-partnership-note{
+  margin:22px 0 0;
+  color:#9cb1c5;
+  font-size:13px;
+  text-align:center;
+}
+
+@media (max-width:700px){
+  .ministry-partnership{
+    margin-bottom:64px;
+  }
+
+  .ministry-partnership-grid{
+    grid-template-columns:1fr;
+  }
+
+  .ministry-partnership-actions .button{
+    width:100%;
+    min-height:52px;
+  }
+}
