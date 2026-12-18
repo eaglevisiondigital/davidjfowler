@@ -914,3 +914,55 @@ html{
     justify-self:start;
   }
 }
+
+/* Partner With the Vision follows the padded About section. */
+.partner-section{
+  padding-top:0;
+}
+.partner-section h2{
+  text-wrap:balance;
+}
+.partner-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+.partner-card .partner-logo{
+  z-index:1;
+  margin:0 0 8px;
+}
+.partner-logo{
+  display:grid;
+  place-items:center;
+  text-align:center;
+  width:100%;
+  height:clamp(120px,12vw,160px);
+}
+.partner-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:auto;
+  padding-top:12px;
+}
+.partner-card .partner-actions .button{
+  flex:1 1 145px;
+  margin-top:0;
+  color:#fff;
+  text-align:center;
+}
+.partner-actions .button:focus-visible{
+  outline:3px solid #f0c171;
+  outline-offset:4px;
+}
+.partner-note{
+  text-align:center;
+  font-size:13px;
+  color:#9fb5ca;
+  margin:22px 0 0;
+}
+@media(max-width:760px){
+  .partner-grid{
+    grid-template-columns:1fr;
+  }
+}
